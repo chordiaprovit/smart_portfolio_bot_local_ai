@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T01:00:04",
-  "count": 11,
+  "generated_at": "2026-12-01T08:11:57",
+  "count": 10,
   "signals": [
     {
       "ticker": "AON",
@@ -99,17 +99,6 @@
       "total_value": 63718.03,
       "transaction_date": "2023-04-28",
       "filing_date": "2026-10-22",
-      "signal_strength": "LOW"
-    },
-    {
-      "ticker": "ALLE",
-      "insider_name": "Steven Mizell",
-      "insider_role": "Director",
-      "shares_bought": 170.0,
-      "price_per_share": 158.28,
-      "total_value": 26907.6,
-      "transaction_date": "2026-08-28",
-      "filing_date": "2026-08-31",
       "signal_strength": "LOW"
     },
     {
