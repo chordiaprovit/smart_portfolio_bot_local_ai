@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-02T14:55:06",
-  "count": 10,
+  "generated_at": "2026-12-03T19:22:47",
+  "count": 9,
   "signals": [
-    {
-      "ticker": "AON",
-      "insider_name": "Lester B Knight",
-      "insider_role": "Director",
-      "shares_bought": 20000.0,
-      "price_per_share": 327.4844,
-      "total_value": 6549688.29,
-      "transaction_date": "2026-09-02",
-      "filing_date": "2026-09-03",
-      "signal_strength": "MEDIUM"
-    },
     {
       "ticker": "ACN",
       "insider_name": "Julie Spellman Sweet",
