@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-09T03:03:38",
+  "fetched_at": "2026-12-10T07:17:19",
   "signals": [
     {
       "ticker": "ADI",
       "headline": "Analog Devices Sees Strong 2027 Demand, Record Cash Flow Despite Spending Surge",
-      "keyword": "strong",
+      "keyword": "record",
       "direction": "\u2191",
       "score": 9.5,
       "source": "Yahoo Finance",
@@ -52,26 +52,6 @@
       "published": "Sun, 06 Dec 2026 05:12:14 +0000"
     },
     {
-      "ticker": "MO",
-      "headline": "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/06/altria-raised-its-dividend-57-straight-years-here-s-how-many-shares-you-need-for-usd1-000-in-yearly-passive-income/?.tsrc=rss",
-      "published": "Sun, 06 Dec 2026 08:35:02 +0000"
-    },
-    {
-      "ticker": "MO",
-      "headline": "Philip Morris Raised Its Dividend Nearly Twice as Fast as Altria This Year",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/05/philip-morris-raised-its-dividend-nearly-twice-as-fast-as-altria-this-year/?.tsrc=rss",
-      "published": "Sat, 05 Dec 2026 13:17:25 +0000"
-    },
-    {
       "ticker": "AMCR",
       "headline": "Amcor Raised Its Dividend Despite Burning Through $820 Million in Cash Last Quarter",
       "keyword": "dividend",
@@ -82,19 +62,19 @@
       "published": "Mon, 07 Dec 2026 20:47:10 +0000"
     },
     {
-      "ticker": "AXP",
-      "headline": "Mastercard Lifted Its Quarterly Dividend 15%. Visa and American Express Have Raised Theirs at Double-Digit Rates Too",
-      "keyword": "dividend",
+      "ticker": "AMT",
+      "headline": "American Tower Sees Growth Rebounding in 2027 as DISH Churn Fades",
+      "keyword": "rebound",
       "direction": "\u2191",
       "score": 8.0,
       "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/mastercard-lifted-its-quarterly-dividend-15-visa-and-american-express-have-raised-theirs-at-double-digit-rates-too?ref=yahoofinancedividend&tlnk=yf-261206-226348w7&.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 22:39:46 +0000"
+      "url": "https://www.marketbeat.com/instant-alerts/event-american-tower-sees-growth-rebounding-in-2027-as-dish-churn-fades-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 14:12:25 +0000"
     },
     {
       "ticker": "AWK",
       "headline": "CenterPoint Targets 6% Annual Dividend Growth Through 2035. These 4 Utilities Stand Out",
-      "keyword": "growth",
+      "keyword": "dividend",
       "direction": "\u2191",
       "score": 8.0,
       "source": "Yahoo Finance",
@@ -102,34 +82,14 @@
       "published": "Sat, 05 Dec 2026 19:17:04 +0000"
     },
     {
-      "ticker": "AME",
-      "headline": "AMETEK (AME) Stock Gets Fair Value Bump After Q3 Beat And Indicor Deal",
-      "keyword": "deal",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ametek-ame-stock-gets-fair-221054271.html?.tsrc=rss",
-      "published": "Fri, 06 Nov 2026 22:10:54 +0000"
-    },
-    {
       "ticker": "AMGN",
       "headline": "Merck and Amgen Have Both Surged Over 40% This Year, but Their Dividends Face Different Risks",
-      "keyword": "surge",
+      "keyword": "dividend",
       "direction": "\u2191",
       "score": 8.0,
       "source": "Yahoo Finance",
       "url": "https://247wallst.com/investing/2026/12/04/merck-and-amgen-have-both-surged-over-40-this-year-but-their-dividends-face-different-risks/?.tsrc=rss",
       "published": "Fri, 04 Dec 2026 17:47:41 +0000"
-    },
-    {
-      "ticker": "AMAT",
-      "headline": "Applied Materials (AMAT) Forecasts More Growth After a Record Year",
-      "keyword": "growth",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-amat-forecasts-more-202637135.html?.tsrc=rss",
-      "published": "Mon, 07 Dec 2026 20:26:37 +0000"
     },
     {
       "ticker": "ACGL",
@@ -142,16 +102,6 @@
       "published": "Fri, 04 Dec 2026 16:00:06 +0000"
     },
     {
-      "ticker": "ADM",
-      "headline": "Rex Post Record Third Quarter; Growth Initiatives Strengthen Earnings Outlook \u2013 Downloadable Report",
-      "keyword": "growth",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rex-post-record-third-quarter-140739796.html?.tsrc=rss",
-      "published": "Mon, 07 Dec 2026 14:07:39 +0000"
-    },
-    {
       "ticker": "AIZ",
       "headline": "All You Need to Know About Assurant (AIZ) Rating Upgrade to Strong Buy",
       "keyword": "strong",
@@ -160,26 +110,6 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/know-assurant-aiz-rating-upgrade-160003340.html?.tsrc=rss",
       "published": "Thu, 19 Nov 2026 16:00:03 +0000"
-    },
-    {
-      "ticker": "T",
-      "headline": "AT&T Bets on Fiber Expansion Over Deals as Fourth-Quarter Growth Slows",
-      "keyword": "growth",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://www.marketbeat.com/instant-alerts/event-att-bets-on-fiber-expansion-over-deals-as-fourth-quarter-growth-slows-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 15:12:58 +0000"
-    },
-    {
-      "ticker": "ADSK",
-      "headline": "Autodesk CFO Sees Strong Renewals Supporting Growth, Warns Against Reading Into Q4 Billings",
-      "keyword": "strong",
-      "direction": "\u2191",
-      "score": 8.0,
-      "source": "Yahoo Finance",
-      "url": "https://www.marketbeat.com/instant-alerts/event-autodesk-cfo-sees-strong-renewals-supporting-growth-warns-against-reading-into-q4-billings-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Sat, 05 Dec 2026 11:12:09 +0000"
     },
     {
       "ticker": "ADP",
@@ -204,7 +134,7 @@
     {
       "ticker": "MMM",
       "headline": "3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapter",
-      "keyword": "buyback",
+      "keyword": "dividend",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
@@ -233,6 +163,16 @@
     },
     {
       "ticker": "AOS",
+      "headline": "New Strong Sell Stocks for December 9th",
+      "keyword": "strong",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-sell-stocks-december-9th-085600828.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 08:56:00 +0000"
+    },
+    {
+      "ticker": "AOS",
       "headline": "UPS vs. A. O. Smith: Which Dividend Stock Pays You More in 10 Years?",
       "keyword": "dividend",
       "direction": "\u2191",
@@ -252,44 +192,44 @@
       "published": "Thu, 03 Dec 2026 20:32:11 +0000"
     },
     {
-      "ticker": "AOS",
-      "headline": "New Strong Sell Stocks for November 20th",
-      "keyword": "strong",
+      "ticker": "ABT",
+      "headline": "How Investors Are Reacting To Abbott Laboratories (ABT) Amulet 360 Approval",
+      "keyword": "approval",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-sell-stocks-november-20th-135600973.html?.tsrc=rss",
-      "published": "Fri, 20 Nov 2026 13:56:00 +0000"
+      "url": "https://finance.yahoo.com/healthcare/articles/investors-reacting-abbott-laboratories-abt-151015846.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 15:10:15 +0000"
     },
     {
       "ticker": "ABBV",
-      "headline": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
-      "keyword": "deal",
+      "headline": "Medincell SA (MDCLF) (Q2 2027) Earnings Call Highlights: Royalties Surge 68% as WELTRUZA Launch ...",
+      "keyword": "surge",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/halo-inks-enhanze-licensing-deal-145500765.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 14:55:00 +0000"
+      "url": "https://finance.yahoo.com/healthcare/articles/medincell-sa-mdclf-q2-2027-182020436.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 18:20:20 +0000"
     },
     {
       "ticker": "ABBV",
-      "headline": "Want Income for Life? These 3 Healthcare Stocks Have Raised Their Payouts Through Every Kind of Market",
-      "keyword": "raised",
+      "headline": "Valkai Raises $250M to Accelerate Development in Life Sciences With Agent Systems",
+      "keyword": "raises",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/08/want-income-for-life-these-3-healthcare-stocks-have-raised-their-payouts-through-every-kind-of-market/?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 13:55:02 +0000"
+      "url": "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 15:00:00 +0000"
     },
     {
       "ticker": "ABBV",
-      "headline": "Abbvie is More Than a Dividend Stock, We See 21% Upside Ahead",
-      "keyword": "dividend",
+      "headline": "39 Awards, One Science-Driven Portfolio: Allergan Aesthetics Wins Big in 2026",
+      "keyword": "wins",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/08/abbvie-is-more-than-a-dividend-stock-we-see-21-upside-ahead/?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 12:17:47 +0000"
+      "url": "https://finance.yahoo.com/healthcare/articles/39-awards-one-science-driven-130500473.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:05:00 +0000"
     },
     {
       "ticker": "ACN",
@@ -303,13 +243,33 @@
     },
     {
       "ticker": "ADBE",
-      "headline": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?",
-      "keyword": "rebound",
+      "headline": "Adobe Inc (ADBE) (Q4 2026) Earnings Call Highlights: Record Revenue and Surging AI-First ...",
+      "keyword": "record",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 21:30:00 +0000"
+      "url": "https://finance.yahoo.com/technology/ai/articles/adobe-inc-adbe-q4-2026-002025955.html?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 00:20:25 +0000"
+    },
+    {
+      "ticker": "AMD",
+      "headline": "Advanced Micro Devices Sees 80% Revenue Growth in 2027 Despite Tight Chip Supplies",
+      "keyword": "growth",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.marketbeat.com/instant-alerts/event-advanced-micro-devices-sees-80-revenue-growth-in-2027-despite-tight-chip-supplies-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 20:12:20 +0000"
+    },
+    {
+      "ticker": "AMD",
+      "headline": "AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027?",
+      "keyword": "strong",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2026/12/09/amd-has-more-than-doubled-in-2026-and-just-climbed-another-4-on-a-strong-day-for-chip-stocks-can-the-stock-reach-500-by-2027/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 18:58:21 +0000"
     },
     {
       "ticker": "AES",
@@ -402,16 +362,6 @@
       "published": "Tue, 01 Dec 2026 17:17:39 +0000"
     },
     {
-      "ticker": "A",
-      "headline": "Automated Oligonucleotide Synthesizer Market - Global Forecast 2026-2032: Growth from $851.12 Million (2026) to $1.88 Billion by 2032, Profiling Thermo Fisher, Merck KGaA, Agilent, Danaher & Other Key Players",
-      "keyword": "growth",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/automated-oligonucleotide-synthesizer-market-global-142000156.html?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 14:20:00 +0000"
-    },
-    {
       "ticker": "APD",
       "headline": "Is Air Products and Chemicals Stock Outperforming the Nasdaq?",
       "keyword": "outperform",
@@ -440,16 +390,6 @@
       "source": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/air-products-and-chemicals-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261203-57q3c6jg&.tsrc=rss",
       "published": "Thu, 03 Dec 2026 17:28:53 +0000"
-    },
-    {
-      "ticker": "APD",
-      "headline": "Air Products and Chemicals or Altria: Only One Gets My Dividend Dollars for the Next 20 Years",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/air-products-and-chemicals-or-altria-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261204-q5vw6fvh&.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 17:27:23 +0000"
     },
     {
       "ticker": "ABNB",
@@ -563,6 +503,16 @@
     },
     {
       "ticker": "ALL",
+      "headline": "Is Allstate Corporation Stock Outperforming the Nasdaq?",
+      "keyword": "outperform",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9208784/is-allstate-corporation-stock-outperforming-the-nasdaq?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 15:22:58 +0000"
+    },
+    {
+      "ticker": "ALL",
       "headline": "Allstate Announces Preferred Dividends Payable Jan. 15, 2027",
       "keyword": "dividend",
       "direction": "\u2191",
@@ -573,23 +523,63 @@
     },
     {
       "ticker": "GOOGL",
-      "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
+      "headline": "Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",
       "keyword": "strong",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 23:12:00 +0000"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-fundamentals-shaky-sentiment-navigating-224700522.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 22:47:00 +0000"
+    },
+    {
+      "ticker": "GOOGL",
+      "headline": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
+      "keyword": "record",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 23:00:00 +0000"
     },
     {
       "ticker": "GOOG",
-      "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
-      "keyword": "strong",
+      "headline": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
+      "keyword": "record",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 23:12:00 +0000"
+      "url": "https://beincrypto.com/broadcom-record-quarter-ai-target-question/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 23:00:00 +0000"
+    },
+    {
+      "ticker": "MO",
+      "headline": "$10,000 Split Between Altria and Realty Income Could Generate $550 in Dividends in 2027. Here's the Math.",
+      "keyword": "dividend",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/09/10000-split-between-altria-and-realty-income-could-generate-550-in-dividends-in-2027-heres-the-math/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 23:28:02 +0000"
+    },
+    {
+      "ticker": "MO",
+      "headline": "Our Favorite Dividend Stocks For 2027",
+      "keyword": "dividend",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/videos/our-favorite-dividend-stocks-for-2027/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 20:37:49 +0000"
+    },
+    {
+      "ticker": "MO",
+      "headline": "Altria Stock Is Up 35% in 2026. Is the 5.6%-Yielding Dividend King Still a Buy for 2027?",
+      "keyword": "dividend",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/09/altria-stock-is-up-35-in-2026-is-the-5-6-yielding-dividend-king-still-a-buy-for-2027/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 15:50:02 +0000"
     },
     {
       "ticker": "MO",
@@ -620,36 +610,6 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/altrias-pricing-power-support-long-134900696.html?.tsrc=rss",
       "published": "Mon, 07 Dec 2026 13:49:00 +0000"
-    },
-    {
-      "ticker": "MO",
-      "headline": "A 65-Year-Old With $1,250,000 in Healthpeak, Omega Healthcare and Altria Collects $5,932 a Month in Dividends. How Safe Is Each Check?",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/a-65-year-old-with-1250000-in-healthpeak-omega-healthcare-and-altria-collects-6093-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261205-62jqmq3j&.tsrc=rss",
-      "published": "Sat, 05 Dec 2026 20:05:40 +0000"
-    },
-    {
-      "ticker": "MO",
-      "headline": "What Does Altria Group (MO) Keeping Its Research Center Mean For Smoke Free Growth?",
-      "keyword": "growth",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/healthcare/articles/does-altria-group-mo-keeping-211625370.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 21:16:25 +0000"
-    },
-    {
-      "ticker": "AMZN",
-      "headline": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
-      "keyword": "strong",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 23:12:00 +0000"
     },
     {
       "ticker": "AMCR",
@@ -753,6 +713,16 @@
     },
     {
       "ticker": "AXP",
+      "headline": "American Express CEO Targets Mid-Teens EPS Growth in 2027 Despite Headwinds",
+      "keyword": "growth",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.marketbeat.com/instant-alerts/event-american-express-ceo-targets-mid-teens-eps-growth-in-2027-despite-headwinds-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 09:12:18 +0000"
+    },
+    {
+      "ticker": "AXP",
       "headline": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire\u2019s \u2018Rip Van Winkle Slumber.\u2019 Those Two Stocks Now Pay Greg Abel\u2019s Berkshire More Than $1.4 Billion a Year in Dividends",
       "keyword": "dividend",
       "direction": "\u2191",
@@ -763,16 +733,6 @@
     },
     {
       "ticker": "AXP",
-      "headline": "American Express (AXP) Dividend Keeps Cash Returns In Focus On An Undervalued Narrative",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-dividend-keeps-221017282.html?.tsrc=rss",
-      "published": "Fri, 04 Dec 2026 22:10:17 +0000"
-    },
-    {
-      "ticker": "AXP",
       "headline": "Berkshire Hathaway Paid 1 Cash Dividend in Warren Buffett's 60 Years in Charge. Here's What Shareholders Got in Return.",
       "keyword": "dividend",
       "direction": "\u2191",
@@ -780,16 +740,6 @@
       "source": "Yahoo Finance",
       "url": "https://www.fool.com/investing/2026/12/08/berkshire-hathaway-paid-1-cash-dividend-in-warren-buffetts-60-years-in-charge-heres-what-shareholders-got-instead/?.tsrc=rss",
       "published": "Tue, 08 Dec 2026 11:30:01 +0000"
-    },
-    {
-      "ticker": "AXP",
-      "headline": "Warren Buffett Finished Buying This Stock 31 Years Ago. Here's Why It's My Top Dividend Stock to Buy for 2027.",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/05/warren-buffett-finished-buying-this-stock-31-years-ago-here-s-why-it-s-my-top-dividend-stock-to-buy-for-2027/?.tsrc=rss",
-      "published": "Sat, 05 Dec 2026 15:05:02 +0000"
     },
     {
       "ticker": "AIG",
@@ -832,16 +782,6 @@
       "published": "Mon, 23 Nov 2026 22:26:22 +0000"
     },
     {
-      "ticker": "AMT",
-      "headline": "American Tower or Essex Property Trust: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/american-tower-or-essex-property-trust-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261125-ffg8r965&.tsrc=rss",
-      "published": "Mon, 23 Nov 2026 22:26:10 +0000"
-    },
-    {
       "ticker": "AWK",
       "headline": "American Water Announces Quarterly Dividend",
       "keyword": "dividend",
@@ -852,14 +792,14 @@
       "published": "Fri, 04 Dec 2026 15:39:00 +0000"
     },
     {
-      "ticker": "AMP",
-      "headline": "Ameriprise Financial CFO Outlines Adviser Growth Strategy as Talent Competition Heats Up",
+      "ticker": "AWK",
+      "headline": "Will CWT's Expanding Customer Base Support Long-Term Growth?",
       "keyword": "growth",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://www.marketbeat.com/instant-alerts/event-ameriprise-financial-cfo-outlines-adviser-growth-strategy-as-talent-competition-heats-up-2026-11-13/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Fri, 13 Nov 2026 06:14:33 +0000"
+      "url": "https://finance.yahoo.com/real-estate/articles/cwts-expanding-customer-support-long-172100345.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 17:21:00 +0000"
     },
     {
       "ticker": "AMGN",
@@ -882,14 +822,14 @@
       "published": "Sat, 05 Dec 2026 18:50:32 +0000"
     },
     {
-      "ticker": "AMGN",
-      "headline": "Amgen Calls 2030 EPS Target Stale, Sees Growth in MariTide and Cancer Pipeline",
+      "ticker": "APH",
+      "headline": "Looking for a Growth Stock? 3 Reasons Why Amphenol (APH) is a Solid Choice",
       "keyword": "growth",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://www.marketbeat.com/instant-alerts/event-amgen-calls-2030-eps-target-stale-sees-growth-in-maritide-and-cancer-pipeline-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 14:12:37 +0000"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/looking-growth-stock-3-reasons-164502228.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 16:45:02 +0000"
     },
     {
       "ticker": "APH",
@@ -900,6 +840,16 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-7th-083300419.html?.tsrc=rss",
       "published": "Mon, 07 Dec 2026 08:33:00 +0000"
+    },
+    {
+      "ticker": "ADI",
+      "headline": "Is Analog Devices Stock Outperforming the Dow?",
+      "keyword": "outperform",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.barchart.com/story/news/9201724/is-analog-devices-stock-outperforming-the-dow?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 10:23:35 +0000"
     },
     {
       "ticker": "ADI",
@@ -1002,14 +952,24 @@
       "published": "Mon, 30 Nov 2026 15:02:28 +0000"
     },
     {
-      "ticker": "AAPL",
-      "headline": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here\u2019s How Many Shares You\u2019d Need to Earn $1,000 a Year in Dividends.",
-      "keyword": "dividend",
+      "ticker": "APO",
+      "headline": "Apollo Announces Leadership Appointments Reinforcing Continuity under CEO Marc Rowan and President James Zelter as Firm Enters Next Phase of Growth",
+      "keyword": "growth",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/?.tsrc=rss",
-      "published": "Wed, 09 Dec 2026 01:25:02 +0000"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-announces-leadership-appointments-reinforcing-123000561.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 12:30:00 +0000"
+    },
+    {
+      "ticker": "AMAT",
+      "headline": "Applied Materials, Inc. (AMAT) Fell Despite Record Results: Is the AI Growth Story Still Intact?",
+      "keyword": "record",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-inc-amat-fell-195155785.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 19:51:55 +0000"
     },
     {
       "ticker": "APTV",
@@ -1060,16 +1020,6 @@
       "source": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/how-many-shares-of-archer-daniels-midland-or-tyson-foods-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-7g6rx3f6&.tsrc=rss",
       "published": "Sat, 28 Nov 2026 20:20:16 +0000"
-    },
-    {
-      "ticker": "ADM",
-      "headline": "Procter & Gamble or Archer-Daniels-Midland: The One Dividend Stock I\u2019d Hold for the Next 10 Years",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/procter-gamble-or-archer-daniels-midland-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261123-47g8h987&.tsrc=rss",
-      "published": "Mon, 23 Nov 2026 04:33:50 +0000"
     },
     {
       "ticker": "ANET",
@@ -1153,13 +1103,13 @@
     },
     {
       "ticker": "T",
-      "headline": "Stock Market Today, Dec. 8: AT&T Holds Steady After Raising 2026 Adjusted EBITDA Growth Outlook",
-      "keyword": "growth",
+      "headline": "Ford and AT&T Both Yield Nearly 5%, but Their Dividends Face Different Risks",
+      "keyword": "dividend",
       "direction": "\u2191",
       "score": 6.5,
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-att-holds-steady-after-raising-2026-adjusted-ebitda-growth-outlook/?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 22:14:23 +0000"
+      "url": "https://247wallst.com/investing/2026/12/09/ford-and-att-both-yield-nearly-5-but-their-dividends-face-different-risks/?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:17:26 +0000"
     },
     {
       "ticker": "ATO",
@@ -1203,6 +1153,16 @@
     },
     {
       "ticker": "ADSK",
+      "headline": "How Investors May Respond To Autodesk (ADSK) Raised Sales Forecast",
+      "keyword": "raised",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-autodesk-adsk-131319179.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:13:19 +0000"
+    },
+    {
+      "ticker": "ADSK",
       "headline": "Autodesk (ADSK) Stock May Be 31% Undervalued Despite Bullish Analyst Targets",
       "keyword": "bullish",
       "direction": "\u2191",
@@ -1210,6 +1170,26 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/autodesk-adsk-stock-may-31-020840481.html?.tsrc=rss",
       "published": "Wed, 09 Dec 2026 02:08:40 +0000"
+    },
+    {
+      "ticker": "ADP",
+      "headline": "Automatic Data Processing (ADP) Stock May Be Reasonable Following Raised Outlook",
+      "keyword": "raised",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-stock-181245699.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 18:12:45 +0000"
+    },
+    {
+      "ticker": "ADP",
+      "headline": "Automatic Data Processing (ADP) Dividend Hike Keeps Valuation Questions Front And Center",
+      "keyword": "dividend",
+      "direction": "\u2191",
+      "score": 6.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-dividend-121302903.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 12:13:02 +0000"
     },
     {
       "ticker": "ADP",
@@ -1242,16 +1222,6 @@
       "published": "Thu, 03 Dec 2026 17:24:47 +0000"
     },
     {
-      "ticker": "ADP",
-      "headline": "Constellation Brands or ADP: Only One Gets My Dividend Dollars for the Next 20 Years",
-      "keyword": "dividend",
-      "direction": "\u2191",
-      "score": 6.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/constellation-brands-or-adp-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261207-7cqh8f6x&.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 17:24:34 +0000"
-    },
-    {
       "ticker": "MMM",
       "headline": "RTX, 3M and Illinois Tool Works Just Fell. Their Dividend Stories Are Still Growing",
       "keyword": "dividend",
@@ -1262,14 +1232,14 @@
       "published": "Sat, 21 Nov 2026 19:07:21 +0000"
     },
     {
-      "ticker": "AMD",
-      "headline": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-      "keyword": "growth",
+      "ticker": "ABT",
+      "headline": "Citi\u2019s medtech reset: 2 upgrades, 2 downgrades and 2 top picks for 2027",
+      "keyword": "upgrade",
       "direction": "\u2192",
       "score": 5.0,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/articles/amd-announces-executive-appointments-leadership-210500799.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 21:05:00 +0000"
+      "url": "https://finance.yahoo.com/healthcare/articles/citi-medtech-reset-2-upgrades-135916397.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:59:16 +0000"
     },
     {
       "ticker": "ALGN",
@@ -1290,6 +1260,16 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-downgraded-roblox-upgraded-wall-144338503.html?.tsrc=rss",
       "published": "Mon, 07 Dec 2026 14:43:38 +0000"
+    },
+    {
+      "ticker": "AEE",
+      "headline": "Ameren CEO Marty Lyons on Missouri\u2019s Power Growth Potential at EEI 2026",
+      "keyword": "growth",
+      "direction": "\u2192",
+      "score": 5.0,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/ameren-ceo-marty-lyons-missouri-161428633.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 16:14:28 +0000"
     },
     {
       "ticker": "AEE",
@@ -1332,16 +1312,6 @@
       "published": "Wed, 18 Nov 2026 12:34:45 +0000"
     },
     {
-      "ticker": "T",
-      "headline": "AT&T CEO Acknowledges Weaker Q4 Fiber Growth, Expects Better Volumes After Pricing Changes \u2014 T Stock Slides",
-      "keyword": "growth",
-      "direction": "\u2192",
-      "score": 5.0,
-      "source": "Yahoo Finance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/at-and-t-ceo-acknowledges-weaker-q4-fiber-growth-expects-better-volumes-after-pricing-changes-t-stock-slides/cN50u8bR9HV?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 16:32:43 +0000"
-    },
-    {
       "ticker": "ABBV",
       "headline": "AbbVie (ABBV) Says AQUIPTA Cut Menstrual Migraine Days In Phase 3 Trial",
       "keyword": "cut",
@@ -1352,24 +1322,44 @@
       "published": "Tue, 08 Dec 2026 19:12:39 +0000"
     },
     {
-      "ticker": "ACN",
-      "headline": "Here's Why Accenture (ACN) Fell More Than Broader Market",
-      "keyword": "fell",
+      "ticker": "ADBE",
+      "headline": "Adobe stock sinks as 2027 revenue forecast disappoints",
+      "keyword": "disappoints",
       "direction": "\u2193",
       "score": 3.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-accenture-acn-fell-215001973.html?.tsrc=rss",
-      "published": "Mon, 07 Dec 2026 21:50:01 +0000"
+      "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 21:12:36 +0000"
     },
     {
       "ticker": "ADBE",
-      "headline": "Adobe Stock Is Headed for Its First 3-Year Losing Streak Since Its 1986 IPO. History Says What Followed Its 2-Year Slumps.",
-      "keyword": "slump",
+      "headline": "Michael Burry Says Adobe\u2019s Weak Revenue Outlook Is \u2018Feeding The Doom Loop\u2019 \u2013 But Sees A \u2018Competitive Advantage In All That Complexity\u2019",
+      "keyword": "weak",
       "direction": "\u2193",
       "score": 3.5,
       "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/08/adobe-stock-is-headed-for-its-first-3-year-losing-streak-since-its-1986-ipo-history-says-what-followed-its-2-year-slumps/?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 11:07:01 +0000"
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-adobe-weak-outlook-competitive-advantage-ai/cN5ZpyiR9Dl?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 04:40:39 +0000"
+    },
+    {
+      "ticker": "ADBE",
+      "headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+      "keyword": "strong",
+      "direction": "\u2193",
+      "score": 3.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+      "published": "Thu, 10 Dec 2026 04:08:54 +0000"
+    },
+    {
+      "ticker": "ALB",
+      "headline": "Tesla Says Its Lithium Refinery Is Now Making \u201cBattery-Grade Lithium.\u201d That\u2019s a Problem for Albemarle",
+      "keyword": "fine",
+      "direction": "\u2193",
+      "score": 3.5,
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/tesla-says-its-lithium-refinery-is-now-making-battery-grade-lithium-thats-a-problem-for-albemarle?ref=yahoofinance&tlnk=yf-261209-379prw8g&.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 17:50:36 +0000"
     },
     {
       "ticker": "ALGN",
@@ -1382,26 +1372,6 @@
       "published": "Thu, 19 Nov 2026 07:12:09 +0000"
     },
     {
-      "ticker": "GOOGL",
-      "headline": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
-      "keyword": "cut",
-      "direction": "\u2193",
-      "score": 3.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 21:05:00 +0000"
-    },
-    {
-      "ticker": "GOOG",
-      "headline": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
-      "keyword": "cut",
-      "direction": "\u2193",
-      "score": 3.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intellicheck-appoints-former-google-privacy-210500996.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 21:05:00 +0000"
-    },
-    {
       "ticker": "MO",
       "headline": "A $1,200,000 Portfolio in Omega Healthcare, Altria and UPS Pays $66,789 a Year in Dividends. Here\u2019s What Happens if One Cuts",
       "keyword": "dividend",
@@ -1410,16 +1380,6 @@
       "source": "Yahoo Finance",
       "url": "https://www.tikr.com/blog/a-1200000-portfolio-in-omega-healthcare-altria-and-ups-pays-69576-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261206-8hc57q84&.tsrc=rss",
       "published": "Sun, 06 Dec 2026 11:35:21 +0000"
-    },
-    {
-      "ticker": "AMZN",
-      "headline": "Air cargo executive de Bruijn resurfaces at ATSG",
-      "keyword": "cut",
-      "direction": "\u2193",
-      "score": 3.5,
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/air-cargo-executive-bruijn-resurfaces-213544042.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 21:35:44 +0000"
     },
     {
       "ticker": "AEE",
@@ -1482,16 +1442,6 @@
       "published": "Thu, 03 Dec 2026 19:50:33 +0000"
     },
     {
-      "ticker": "APH",
-      "headline": "Three Amphenol Executives Are Cashing Out. Should Investors Worry?",
-      "keyword": "cut",
-      "direction": "\u2193",
-      "score": 3.5,
-      "source": "Yahoo Finance",
-      "url": "https://247wallst.com/investing/2026/12/03/three-amphenol-executives-are-cashing-out-should-investors-worry/?.tsrc=rss",
-      "published": "Thu, 03 Dec 2026 16:27:34 +0000"
-    },
-    {
       "ticker": "ADI",
       "headline": "Missed Out On Analog Devices' Run? Here Is What Holders Saw",
       "keyword": "miss",
@@ -1523,23 +1473,13 @@
     },
     {
       "ticker": "AAPL",
-      "headline": "Qualcomm\u2019s Handset Revenue Fell 26%. Now Phones Will \u201cContinue to Collapse in 2027\u201d",
-      "keyword": "fell",
-      "direction": "\u2193",
-      "score": 3.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8&.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 22:50:35 +0000"
-    },
-    {
-      "ticker": "AMAT",
-      "headline": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
+      "headline": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
       "keyword": "fine",
       "direction": "\u2193",
       "score": 3.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/applied-materials-ceo-addresses-250-221900958.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 22:19:00 +0000"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 18:17:36 +0000"
     },
     {
       "ticker": "ADM",
@@ -1552,24 +1492,14 @@
       "published": "Mon, 07 Dec 2026 21:06:42 +0000"
     },
     {
-      "ticker": "T",
-      "headline": "AT&T Chief Executive Stankey Predicts Industry M&A. Could Comcast Be In Play?",
-      "keyword": "cut",
+      "ticker": "ADSK",
+      "headline": "Autodesk Stock: Is ADSK Underperforming the Technology Sector?",
+      "keyword": "underperform",
       "direction": "\u2193",
       "score": 3.5,
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/32dfdab2-3433-3de8-afba-c3008856367a/at%26t-chief-executive-stankey.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 16:22:17 +0000"
-    },
-    {
-      "ticker": "T",
-      "headline": "AT&T shares fall over 3% as fibre revenue per customer set to decline again",
-      "keyword": "decline",
-      "direction": "\u2193",
-      "score": 3.5,
-      "source": "Yahoo Finance",
-      "url": "https://www.proactiveinvestors.com/companies/news/1103166/at-t-shares-fall-over-3-as-fibre-revenue-per-customer-set-to-decline-again-1103166.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 15:57:00 +0000"
+      "url": "https://www.barchart.com/story/news/9205757/autodesk-stock-is-adsk-underperforming-the-technology-sector?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:28:37 +0000"
     },
     {
       "ticker": "ADP",
@@ -1580,6 +1510,16 @@
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-sends-stark-warning-185149668.html?.tsrc=rss",
       "published": "Fri, 04 Dec 2026 18:51:49 +0000"
+    },
+    {
+      "ticker": "ADP",
+      "headline": "JPMorgan cuts FIS to Underweight, upgrades ADP to Neutral",
+      "keyword": "upgrade",
+      "direction": "\u2193",
+      "score": 3.5,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-fis-underweight-upgrades-150718867.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 15:07:18 +0000"
     },
     {
       "ticker": "ARE",
@@ -1604,7 +1544,7 @@
     {
       "ticker": "ALL",
       "headline": "Allstate (ALL) Stock Looks Below Fair Value After Catastrophe Losses",
-      "keyword": "losses",
+      "keyword": "loss",
       "direction": "\u2193",
       "score": 2.0,
       "source": "Yahoo Finance",
@@ -1612,9 +1552,19 @@
       "published": "Wed, 02 Dec 2026 14:12:52 +0000"
     },
     {
+      "ticker": "GOOG",
+      "headline": "ADBE Stock Drops 8% After-Hours As Sales Outlook Lags Expectations Amid Rising AI Rivals; Customers Want \u2018Best Of Both Worlds,\u2019 CEO Says",
+      "keyword": "drops",
+      "direction": "\u2193",
+      "score": 2.0,
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/adbe-stock-drops-8-after-hours-as-2027-sales-outlook-lags-expectations-amid-rising-ai-rivals-customers-want-best-of-both-worlds-ceo-says/cN5k9jWR9D4?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 22:36:52 +0000"
+    },
+    {
       "ticker": "APO",
       "headline": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
-      "keyword": "cut",
+      "keyword": "cuts",
       "direction": "\u2193",
       "score": 2.0,
       "source": "Yahoo Finance",
@@ -1624,12 +1574,22 @@
     {
       "ticker": "APTV",
       "headline": "Aptiv PLC (APTV) Stock Drops Despite Market Gains: Important Facts to Note",
-      "keyword": "drop",
+      "keyword": "drops",
       "direction": "\u2193",
       "score": 2.0,
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/aptiv-plc-aptv-stock-drops-215001270.html?.tsrc=rss",
       "published": "Tue, 08 Dec 2026 21:50:01 +0000"
+    },
+    {
+      "ticker": "T",
+      "headline": "AT&T (T) Stock Drops Despite Market Gains: Important Facts to Note",
+      "keyword": "drops",
+      "direction": "\u2193",
+      "score": 2.0,
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/t-t-stock-drops-despite-214504574.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 21:45:04 +0000"
     }
   ]
 }
