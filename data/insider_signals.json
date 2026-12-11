@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T07:25:51",
-  "count": 9,
+  "generated_at": "2026-12-11T08:56:06",
+  "count": 8,
   "signals": [
     {
       "ticker": "ACN",
@@ -66,17 +66,6 @@
       "total_value": 196756.0,
       "transaction_date": "2026-11-05",
       "filing_date": "2026-11-09",
-      "signal_strength": "LOW"
-    },
-    {
-      "ticker": "MO",
-      "insider_name": "Kathryn B. Mcquade",
-      "insider_role": "Director",
-      "shares_bought": 1500.0,
-      "price_per_share": 67.62,
-      "total_value": 101430.0,
-      "transaction_date": "2026-09-09",
-      "filing_date": "2026-09-11",
       "signal_strength": "LOW"
     },
     {
