@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T08:26:28",
-  "count": 7,
+  "generated_at": "2026-12-16T23:52:28",
+  "count": 8,
   "signals": [
     {
       "ticker": "ACN",
@@ -23,6 +23,17 @@
       "transaction_date": "2026-11-13",
       "filing_date": "2026-11-13",
       "signal_strength": "HIGH"
+    },
+    {
+      "ticker": "APA",
+      "insider_name": "Chansoo Joung",
+      "insider_role": "Director",
+      "shares_bought": 30000.0,
+      "price_per_share": 38.09,
+      "total_value": 1142700.0,
+      "transaction_date": "2026-12-16",
+      "filing_date": "2026-12-16",
+      "signal_strength": "MEDIUM"
     },
     {
       "ticker": "ADM",
