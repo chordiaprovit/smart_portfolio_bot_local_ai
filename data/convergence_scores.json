@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:45:47",
+  "generated_at": "2026-12-16T08:26:41",
   "count": 50,
   "scores": [
     {
@@ -15,7 +15,7 @@
         "A top executive bought a large amount of their own company's stock with personal money",
         "Recent price move: 5d=+1.4%, 1d=-0.6%"
       ],
-      "scored_at": "2026-12-15T13:45:32"
+      "scored_at": "2026-12-16T08:26:31"
     },
     {
       "ticker": "ACN",
@@ -30,13 +30,13 @@
         "A top executive bought a large amount of their own company's stock with personal money",
         "Recent price move: 5d=-5.7%, 1d=-2.1%"
       ],
-      "scored_at": "2026-12-15T13:45:29"
+      "scored_at": "2026-12-16T08:26:29"
     },
     {
       "ticker": "AMT",
-      "convergence_score": 5.53,
-      "signal_count": 0,
-      "news_score": 5.6,
+      "convergence_score": 5.68,
+      "signal_count": 1,
+      "news_score": 6.2,
       "insider_signal": 6.0,
       "price_momentum": 5.13,
       "etf_pressure": 5.0,
@@ -44,7 +44,7 @@
       "reasons": [
         "Recent price move: 5d=+0.4%, 1d=+0.2%"
       ],
-      "scored_at": "2026-12-15T13:45:39"
+      "scored_at": "2026-12-16T08:26:35"
     },
     {
       "ticker": "AES",
@@ -58,21 +58,7 @@
       "reasons": [
         "Recent price move: insufficient price data"
       ],
-      "scored_at": "2026-12-15T13:45:30"
-    },
-    {
-      "ticker": "AWK",
-      "convergence_score": 5.44,
-      "signal_count": 1,
-      "news_score": 6.8,
-      "insider_signal": 5.0,
-      "price_momentum": 4.93,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-0.5%, 1d=+0.2%"
-      ],
-      "scored_at": "2026-12-15T13:45:39"
+      "scored_at": "2026-12-16T08:26:30"
     },
     {
       "ticker": "ADM",
@@ -86,7 +72,36 @@
       "reasons": [
         "Recent price move: 5d=-5.1%, 1d=-0.6%"
       ],
-      "scored_at": "2026-12-15T13:45:44"
+      "scored_at": "2026-12-16T08:26:39"
+    },
+    {
+      "ticker": "AXP",
+      "convergence_score": 5.42,
+      "signal_count": 1,
+      "news_score": 7.25,
+      "insider_signal": 5.0,
+      "price_momentum": 4.29,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "News coverage looks positive (score 7.2/10)",
+        "Recent price move: 5d=-2.7%, 1d=-0.1%"
+      ],
+      "scored_at": "2026-12-16T08:26:35"
+    },
+    {
+      "ticker": "AWK",
+      "convergence_score": 5.36,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 4.93,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-0.5%, 1d=+0.2%"
+      ],
+      "scored_at": "2026-12-16T08:26:36"
     },
     {
       "ticker": "AMZN",
@@ -100,22 +115,36 @@
       "reasons": [
         "Recent price move: 5d=-0.8%, 1d=+0.4%"
       ],
-      "scored_at": "2026-12-15T13:45:36"
+      "scored_at": "2026-12-16T08:26:34"
     },
     {
-      "ticker": "ACGL",
+      "ticker": "ATO",
       "convergence_score": 5.35,
       "signal_count": 1,
-      "news_score": 7.25,
+      "news_score": 7.0,
       "insider_signal": 5.0,
-      "price_momentum": 3.92,
+      "price_momentum": 4.27,
       "etf_pressure": 5.0,
       "verdict": "WATCH",
       "reasons": [
-        "News coverage looks positive (score 7.2/10)",
-        "Recent price move: 5d=-4.5%, 1d=+0.2%"
+        "News coverage looks positive (score 7.0/10)",
+        "Recent price move: 5d=-3.7%, 1d=+0.8%"
       ],
-      "scored_at": "2026-12-15T13:45:44"
+      "scored_at": "2026-12-16T08:26:40"
+    },
+    {
+      "ticker": "AMGN",
+      "convergence_score": 5.33,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 4.8,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-1.3%, 1d=+0.5%"
+      ],
+      "scored_at": "2026-12-16T08:26:36"
     },
     {
       "ticker": "ABNB",
@@ -129,7 +158,7 @@
       "reasons": [
         "Recent price move: 5d=+0.9%, 1d=-2.0%"
       ],
-      "scored_at": "2026-12-15T13:45:32"
+      "scored_at": "2026-12-16T08:26:31"
     },
     {
       "ticker": "ANET",
@@ -143,21 +172,7 @@
       "reasons": [
         "Recent price move: 5d=-1.0%, 1d=-0.2%"
       ],
-      "scored_at": "2026-12-15T13:45:44"
-    },
-    {
-      "ticker": "ATO",
-      "convergence_score": 5.3,
-      "signal_count": 1,
-      "news_score": 6.8,
-      "insider_signal": 5.0,
-      "price_momentum": 4.27,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-3.7%, 1d=+0.8%"
-      ],
-      "scored_at": "2026-12-15T13:45:46"
+      "scored_at": "2026-12-16T08:26:39"
     },
     {
       "ticker": "T",
@@ -171,13 +186,27 @@
       "reasons": [
         "Recent price move: 5d=-1.9%, 1d=+0.1%"
       ],
-      "scored_at": "2026-12-15T13:45:46"
+      "scored_at": "2026-12-16T08:26:40"
+    },
+    {
+      "ticker": "ABBV",
+      "convergence_score": 5.25,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 4.4,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-1.0%, 1d=-1.4%"
+      ],
+      "scored_at": "2026-12-16T08:26:29"
     },
     {
       "ticker": "MO",
-      "convergence_score": 5.26,
+      "convergence_score": 5.2,
       "signal_count": 1,
-      "news_score": 6.75,
+      "news_score": 6.5,
       "insider_signal": 5.0,
       "price_momentum": 4.11,
       "etf_pressure": 5.0,
@@ -185,35 +214,7 @@
       "reasons": [
         "Recent price move: 5d=-4.2%, 1d=+0.6%"
       ],
-      "scored_at": "2026-12-15T13:45:36"
-    },
-    {
-      "ticker": "AIZ",
-      "convergence_score": 5.26,
-      "signal_count": 1,
-      "news_score": 6.88,
-      "insider_signal": 5.0,
-      "price_momentum": 3.97,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-4.3%, 1d=+0.2%"
-      ],
-      "scored_at": "2026-12-15T13:45:45"
-    },
-    {
-      "ticker": "AMGN",
-      "convergence_score": 5.21,
-      "signal_count": 0,
-      "news_score": 6.0,
-      "insider_signal": 5.0,
-      "price_momentum": 4.8,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-1.3%, 1d=+0.5%"
-      ],
-      "scored_at": "2026-12-15T13:45:40"
+      "scored_at": "2026-12-16T08:26:33"
     },
     {
       "ticker": "ALLE",
@@ -228,7 +229,7 @@
         "News coverage looks positive (score 7.0/10)",
         "Recent price move: 5d=-4.2%, 1d=-2.0%"
       ],
-      "scored_at": "2026-12-15T13:45:34"
+      "scored_at": "2026-12-16T08:26:32"
     },
     {
       "ticker": "AEP",
@@ -242,7 +243,21 @@
       "reasons": [
         "Recent price move: 5d=-4.3%, 1d=+1.4%"
       ],
-      "scored_at": "2026-12-15T13:45:38"
+      "scored_at": "2026-12-16T08:26:35"
+    },
+    {
+      "ticker": "AIZ",
+      "convergence_score": 5.17,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 3.97,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-4.3%, 1d=+0.2%"
+      ],
+      "scored_at": "2026-12-16T08:26:40"
     },
     {
       "ticker": "LNT",
@@ -256,7 +271,7 @@
       "reasons": [
         "Recent price move: 5d=-4.7%, 1d=+0.2%"
       ],
-      "scored_at": "2026-12-15T13:45:34"
+      "scored_at": "2026-12-16T08:26:32"
     },
     {
       "ticker": "AIG",
@@ -270,7 +285,7 @@
       "reasons": [
         "Recent price move: 5d=-6.5%, 1d=-0.7%"
       ],
-      "scored_at": "2026-12-15T13:45:38"
+      "scored_at": "2026-12-16T08:26:35"
     },
     {
       "ticker": "AMCR",
@@ -284,21 +299,7 @@
       "reasons": [
         "Recent price move: 5d=-5.9%, 1d=-1.4%"
       ],
-      "scored_at": "2026-12-15T13:45:37"
-    },
-    {
-      "ticker": "AXP",
-      "convergence_score": 5.11,
-      "signal_count": 0,
-      "news_score": 6.0,
-      "insider_signal": 5.0,
-      "price_momentum": 4.29,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-2.7%, 1d=-0.1%"
-      ],
-      "scored_at": "2026-12-15T13:45:38"
+      "scored_at": "2026-12-16T08:26:34"
     },
     {
       "ticker": "AOS",
@@ -312,7 +313,21 @@
       "reasons": [
         "Recent price move: 5d=-4.0%, 1d=-1.4%"
       ],
-      "scored_at": "2026-12-15T13:45:28"
+      "scored_at": "2026-12-16T08:26:28"
+    },
+    {
+      "ticker": "ABT",
+      "convergence_score": 5.1,
+      "signal_count": 0,
+      "news_score": 6.0,
+      "insider_signal": 5.0,
+      "price_momentum": 4.24,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-2.6%, 1d=-0.4%"
+      ],
+      "scored_at": "2026-12-16T08:26:29"
     },
     {
       "ticker": "ADP",
@@ -326,7 +341,7 @@
       "reasons": [
         "Recent price move: 5d=-3.2%, 1d=-0.9%"
       ],
-      "scored_at": "2026-12-15T13:45:47"
+      "scored_at": "2026-12-16T08:26:41"
     },
     {
       "ticker": "ADBE",
@@ -340,7 +355,7 @@
       "reasons": [
         "Recent price move: 5d=-4.6%, 1d=-1.4%"
       ],
-      "scored_at": "2026-12-15T13:45:30"
+      "scored_at": "2026-12-16T08:26:29"
     },
     {
       "ticker": "A",
@@ -354,7 +369,7 @@
       "reasons": [
         "Recent price move: 5d=-5.5%, 1d=-0.8%"
       ],
-      "scored_at": "2026-12-15T13:45:31"
+      "scored_at": "2026-12-16T08:26:30"
     },
     {
       "ticker": "APD",
@@ -368,7 +383,7 @@
       "reasons": [
         "Recent price move: 5d=-7.0%, 1d=-0.8%"
       ],
-      "scored_at": "2026-12-15T13:45:32"
+      "scored_at": "2026-12-16T08:26:31"
     },
     {
       "ticker": "ARE",
@@ -382,35 +397,7 @@
       "reasons": [
         "Recent price move: 5d=+1.6%, 1d=+3.3%"
       ],
-      "scored_at": "2026-12-15T13:45:33"
-    },
-    {
-      "ticker": "AAPL",
-      "convergence_score": 5.05,
-      "signal_count": 1,
-      "news_score": 6.5,
-      "insider_signal": 5.0,
-      "price_momentum": 3.36,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-4.8%, 1d=-1.8%"
-      ],
-      "scored_at": "2026-12-15T13:45:42"
-    },
-    {
-      "ticker": "ABT",
-      "convergence_score": 5.04,
-      "signal_count": 0,
-      "news_score": 5.75,
-      "insider_signal": 5.0,
-      "price_momentum": 4.24,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-2.6%, 1d=-0.4%"
-      ],
-      "scored_at": "2026-12-15T13:45:29"
+      "scored_at": "2026-12-16T08:26:32"
     },
     {
       "ticker": "APH",
@@ -424,7 +411,35 @@
       "reasons": [
         "Recent price move: 5d=-4.5%, 1d=-2.4%"
       ],
-      "scored_at": "2026-12-15T13:45:41"
+      "scored_at": "2026-12-16T08:26:37"
+    },
+    {
+      "ticker": "ACGL",
+      "convergence_score": 5.03,
+      "signal_count": 0,
+      "news_score": 6.0,
+      "insider_signal": 5.0,
+      "price_momentum": 3.92,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-4.5%, 1d=+0.2%"
+      ],
+      "scored_at": "2026-12-16T08:26:39"
+    },
+    {
+      "ticker": "ALL",
+      "convergence_score": 5.01,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 3.19,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-6.8%, 1d=-0.5%"
+      ],
+      "scored_at": "2026-12-16T08:26:33"
     },
     {
       "ticker": "AJG",
@@ -438,21 +453,7 @@
       "reasons": [
         "Recent price move: 5d=-6.2%, 1d=-1.2%"
       ],
-      "scored_at": "2026-12-15T13:45:45"
-    },
-    {
-      "ticker": "MMM",
-      "convergence_score": 4.99,
-      "signal_count": 1,
-      "news_score": 6.5,
-      "insider_signal": 5.0,
-      "price_momentum": 3.07,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-5.0%, 1d=-2.7%"
-      ],
-      "scored_at": "2026-12-15T13:45:28"
+      "scored_at": "2026-12-16T08:26:40"
     },
     {
       "ticker": "AME",
@@ -466,7 +467,35 @@
       "reasons": [
         "Recent price move: 5d=-3.4%, 1d=-0.6%"
       ],
-      "scored_at": "2026-12-15T13:45:40"
+      "scored_at": "2026-12-16T08:26:36"
+    },
+    {
+      "ticker": "GOOG",
+      "convergence_score": 4.97,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 2.99,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-7.4%, 1d=-0.7%"
+      ],
+      "scored_at": "2026-12-16T08:26:33"
+    },
+    {
+      "ticker": "GOOGL",
+      "convergence_score": 4.96,
+      "signal_count": 1,
+      "news_score": 6.5,
+      "insider_signal": 5.0,
+      "price_momentum": 2.95,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-7.4%, 1d=-0.8%"
+      ],
+      "scored_at": "2026-12-16T08:26:33"
     },
     {
       "ticker": "AMAT",
@@ -480,7 +509,7 @@
       "reasons": [
         "Recent price move: 5d=-4.7%, 1d=-4.1%"
       ],
-      "scored_at": "2026-12-15T13:45:43"
+      "scored_at": "2026-12-16T08:26:38"
     },
     {
       "ticker": "AON",
@@ -494,21 +523,21 @@
       "reasons": [
         "Recent price move: 5d=-5.7%, 1d=-1.1%"
       ],
-      "scored_at": "2026-12-15T13:45:41"
+      "scored_at": "2026-12-16T08:26:37"
     },
     {
-      "ticker": "ALL",
-      "convergence_score": 4.89,
+      "ticker": "MMM",
+      "convergence_score": 4.86,
       "signal_count": 0,
       "news_score": 6.0,
       "insider_signal": 5.0,
-      "price_momentum": 3.19,
+      "price_momentum": 3.07,
       "etf_pressure": 5.0,
       "verdict": "WATCH",
       "reasons": [
-        "Recent price move: 5d=-6.8%, 1d=-0.5%"
+        "Recent price move: 5d=-5.0%, 1d=-2.7%"
       ],
-      "scored_at": "2026-12-15T13:45:35"
+      "scored_at": "2026-12-16T08:26:28"
     },
     {
       "ticker": "AEE",
@@ -522,7 +551,7 @@
       "reasons": [
         "Recent price move: 5d=-6.0%, 1d=+0.5%"
       ],
-      "scored_at": "2026-12-15T13:45:37"
+      "scored_at": "2026-12-16T08:26:34"
     },
     {
       "ticker": "APA",
@@ -536,7 +565,7 @@
       "reasons": [
         "Recent price move: 5d=-10.7%, 1d=-0.9%"
       ],
-      "scored_at": "2026-12-15T13:45:42"
+      "scored_at": "2026-12-16T08:26:37"
     },
     {
       "ticker": "AMP",
@@ -550,7 +579,7 @@
       "reasons": [
         "Recent price move: 5d=-5.9%, 1d=-0.6%"
       ],
-      "scored_at": "2026-12-15T13:45:39"
+      "scored_at": "2026-12-16T08:26:36"
     },
     {
       "ticker": "ADSK",
@@ -564,7 +593,7 @@
       "reasons": [
         "Recent price move: 5d=-5.1%, 1d=-1.6%"
       ],
-      "scored_at": "2026-12-15T13:45:46"
+      "scored_at": "2026-12-16T08:26:41"
     },
     {
       "ticker": "AFL",
@@ -578,7 +607,7 @@
       "reasons": [
         "Recent price move: 5d=-10.2%, 1d=-4.1%"
       ],
-      "scored_at": "2026-12-15T13:45:31"
+      "scored_at": "2026-12-16T08:26:30"
     },
     {
       "ticker": "ADI",
@@ -592,69 +621,13 @@
       "reasons": [
         "Recent price move: 5d=-3.7%, 1d=-3.5%"
       ],
-      "scored_at": "2026-12-15T13:45:41"
-    },
-    {
-      "ticker": "AMD",
-      "convergence_score": 4.62,
-      "signal_count": 0,
-      "news_score": 5.0,
-      "insider_signal": 5.0,
-      "price_momentum": 3.12,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-4.7%, 1d=-2.8%"
-      ],
-      "scored_at": "2026-12-15T13:45:30"
-    },
-    {
-      "ticker": "GOOG",
-      "convergence_score": 4.6,
-      "signal_count": 0,
-      "news_score": 5.0,
-      "insider_signal": 5.0,
-      "price_momentum": 2.99,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-7.4%, 1d=-0.7%"
-      ],
-      "scored_at": "2026-12-15T13:45:36"
-    },
-    {
-      "ticker": "GOOGL",
-      "convergence_score": 4.59,
-      "signal_count": 0,
-      "news_score": 5.0,
-      "insider_signal": 5.0,
-      "price_momentum": 2.95,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-7.4%, 1d=-0.8%"
-      ],
-      "scored_at": "2026-12-15T13:45:35"
-    },
-    {
-      "ticker": "APTV",
-      "convergence_score": 4.58,
-      "signal_count": 0,
-      "news_score": 4.25,
-      "insider_signal": 5.0,
-      "price_momentum": 3.83,
-      "etf_pressure": 5.0,
-      "verdict": "WATCH",
-      "reasons": [
-        "Recent price move: 5d=-2.9%, 1d=-1.8%"
-      ],
-      "scored_at": "2026-12-15T13:45:43"
+      "scored_at": "2026-12-16T08:26:37"
     },
     {
       "ticker": "ALB",
-      "convergence_score": 4.23,
+      "convergence_score": 4.48,
       "signal_count": 0,
-      "news_score": 3.5,
+      "news_score": 4.5,
       "insider_signal": 5.0,
       "price_momentum": 3.02,
       "etf_pressure": 5.0,
@@ -662,7 +635,35 @@
       "reasons": [
         "Recent price move: 5d=-7.4%, 1d=-0.5%"
       ],
-      "scored_at": "2026-12-15T13:45:33"
+      "scored_at": "2026-12-16T08:26:31"
+    },
+    {
+      "ticker": "APTV",
+      "convergence_score": 4.39,
+      "signal_count": 0,
+      "news_score": 3.5,
+      "insider_signal": 5.0,
+      "price_momentum": 3.83,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-2.9%, 1d=-1.8%"
+      ],
+      "scored_at": "2026-12-16T08:26:39"
+    },
+    {
+      "ticker": "AMD",
+      "convergence_score": 4.25,
+      "signal_count": 0,
+      "news_score": 3.5,
+      "insider_signal": 5.0,
+      "price_momentum": 3.12,
+      "etf_pressure": 5.0,
+      "verdict": "WATCH",
+      "reasons": [
+        "Recent price move: 5d=-4.7%, 1d=-2.8%"
+      ],
+      "scored_at": "2026-12-16T08:26:30"
     },
     {
       "ticker": "ALGN",
@@ -676,22 +677,22 @@
       "reasons": [
         "Recent price move: 5d=-8.5%, 1d=-3.2%"
       ],
-      "scored_at": "2026-12-15T13:45:34"
+      "scored_at": "2026-12-16T08:26:32"
     },
     {
-      "ticker": "ABBV",
-      "convergence_score": 4.13,
+      "ticker": "AAPL",
+      "convergence_score": 4.11,
       "signal_count": 0,
-      "news_score": 2.0,
+      "news_score": 2.75,
       "insider_signal": 5.0,
-      "price_momentum": 4.4,
+      "price_momentum": 3.36,
       "etf_pressure": 5.0,
       "verdict": "WATCH",
       "reasons": [
-        "News coverage looks negative (score 2.0/10)",
-        "Recent price move: 5d=-1.0%, 1d=-1.4%"
+        "News coverage looks negative (score 2.8/10)",
+        "Recent price move: 5d=-4.8%, 1d=-1.8%"
       ],
-      "scored_at": "2026-12-15T13:45:29"
+      "scored_at": "2026-12-16T08:26:38"
     },
     {
       "ticker": "APO",
@@ -705,7 +706,7 @@
       "reasons": [
         "Recent price move: 5d=-9.7%, 1d=-3.9%"
       ],
-      "scored_at": "2026-12-15T13:45:42"
+      "scored_at": "2026-12-16T08:26:38"
     }
   ]
 }
