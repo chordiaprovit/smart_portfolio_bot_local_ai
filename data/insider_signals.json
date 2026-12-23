@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T22:48:13",
-  "count": 8,
+  "generated_at": "2026-12-23T22:35:39",
+  "count": 9,
   "signals": [
     {
       "ticker": "ACN",
@@ -88,6 +88,17 @@
       "total_value": 9999.99,
       "transaction_date": "2026-11-09",
       "filing_date": "2026-11-09",
+      "signal_strength": "LOW"
+    },
+    {
+      "ticker": "ADI",
+      "insider_name": "Robert Oshana",
+      "insider_role": "Chief of Software Digital & AI",
+      "shares_bought": 16.0,
+      "price_per_share": 364.096,
+      "total_value": 5773.11,
+      "transaction_date": "2026-12-21",
+      "filing_date": "2026-12-23",
       "signal_strength": "LOW"
     }
   ]
